@@ -1,0 +1,11 @@
+*{margin: 0%;padding: 0%;}
+header,nav,h1,ul,li{background-color: black;color: white;}
+h1,ul,li{display: inline-block;}
+ul{margin-left:500px}
+li{color: grey;cursor: pointer;}
+li:hover{color: white;}
+h3{width:500px}
+.vasu{padding: 100px;}
+h3{padding: 10px;}
+.vasu{display: inline-block;}
+.homeimg{display: inline;}
